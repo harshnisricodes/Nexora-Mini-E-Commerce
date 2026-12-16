@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEXORA - Discover your next favourite product with a modern shopping experience.">
+    <title>NEXORA | Shop Beyond Expectations</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">NEX<span>ORA.</span></a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#products">Explore</a>
+                <a href="#about">About</a>
+            </nav>
+
+            <button class="cart-button" id="cartToggle" aria-label="Open shopping cart">
+                <span>🛍️</span>
+                <span>Cart</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-label">WELCOME TO THE NEXT LEVEL</p>
+
+                <h1>Shop Beyond<br><span>Expectations.</span></h1>
+
+                <p class="hero-description">
+                    Discover products that match your style.
+                    Explore our collection and make every purchase count.
+                </p>
+
+                <a href="#products" class="hero-button">
+                    Explore Collection <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="hero-circle">
+                    <span>N</span>
+                </div>
+                <div class="hero-tag">THE FUTURE OF SHOPPING</div>
+            </div>
+        </section>
+
+        <!-- PRODUCT SECTION -->
+        <section class="products-section" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">CURATED FOR YOU</p>
+                    <h2>Explore Products<span>.</span></h2>
+                </div>
+
+                <p class="product-count" id="productCount">
+                    Discover our collection
+                </p>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-category="All">All</button>
+                <button class="filter-btn" data-category="Electronics">Electronics</button>
+                <button class="filter-btn" data-category="Fashion">Fashion</button>
+                <button class="filter-btn" data-category="Lifestyle">Lifestyle</button>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be dynamically rendered using JavaScript -->
+            </div>
+
+        </section>
+
+        <!-- SHOPPING CART -->
+        <section class="cart-section" id="cartSection">
+
+            <div class="section-heading">
+                <div>
+                    <p class="section-label">YOUR SELECTION</p>
+                    <h2>Shopping Cart<span>.</span></h2>
+                </div>
+
+                <span class="cart-items-label" id="cartItemsLabel">
+                    0 Items
+                </span>
+            </div>
+
+            <div class="cart-layout">
+
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be rendered using JavaScript -->
+                </div>
+
+                <aside class="cart-summary">
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="subtotal">₹0</strong>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Delivery Fee</span>
+                        <strong id="deliveryFee">₹0</strong>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row grand-total">
+                        <span>Total Amount</span>
+                        <strong id="grandTotal">₹0</strong>
+                    </div>
+
+                    <button class="checkout-button" id="checkoutButton" disabled>
+                        Proceed to Checkout →
+                    </button>
+
+                    <p class="secure-note">
+                        🔒 Demo checkout · No payment required
+                    </p>
+                </aside>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+            <p class="section-label">THE NEXORA EXPERIENCE</p>
+            <h2>Shopping made <span>simple.</span></h2>
+            <p>
+                A modern shopping experience designed to make discovering,
+                selecting and managing your favourite products effortless.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- CHECKOUT MODAL -->
+    <dialog id="checkoutModal" class="checkout-modal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeModal" aria-label="Close checkout preview">
+                ×
+            </button>
+
+            <div class="modal-icon">✦</div>
+
+            <p class="section-label">ORDER PREVIEW</p>
+            <h2>Your Order Summary</h2>
+
+            <div id="checkoutItems" class="checkout-items">
+                <!-- Order details will be dynamically rendered -->
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-row grand-total">
+                <span>Final Total</span>
+                <strong id="checkoutTotal">₹0</strong>
+            </div>
+
+            <p class="demo-message">
+                This is a demonstration checkout. No payment will be collected.
+            </p>
+
+            <button class="checkout-button" id="confirmDemoButton">
+                Got It!
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#" class="logo">NEX<span>ORA.</span></a>
+
+        <p>Shop Beyond Expectations.</p>
+
+        <p>© 2026 NEXORA. Built with creativity.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
